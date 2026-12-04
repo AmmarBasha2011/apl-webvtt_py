@@ -1,0 +1,20 @@
+{
+  "name": "webvtt_py",
+  "package": "webvtt-py",
+  "version": "1.0.0",
+  "title": "مكتبة webvtt_py — مكتبة webvtt للغة APL للغة APL",
+  "description": "مكتبة webvtt للغة APL. كلمات عربية للغة APL تلف حزمة webvtt.",
+  "entry": "webvtt_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "webvtt-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "webvtt_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-webvtt_py"
+}
