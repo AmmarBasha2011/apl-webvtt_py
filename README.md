@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة webvtt_py للغة APL
 
 مكتبة webvtt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `webvtt`.
